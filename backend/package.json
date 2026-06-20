@@ -1,0 +1,21 @@
+{
+  "name": "streaming-chat-backend",
+  "version": "1.0.0",
+  "description": "Backend for streaming chat with LLM tool visualization",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "openai": "^4.28.0",
+    "js-tiktoken": "^1.0.10",
+    "node-fetch": "^3.3.1",
+    "mathjs": "^12.1.0",
+    "moment-timezone": "^0.5.45"
+  }
+}
